@@ -139,3 +139,4 @@ echo "Loading complete!"
 echo ""
 echo "Verify with:"
 echo "aws dynamodb scan --table-name $TABLE_NAME --region $REGION --query 'Count'"
+
