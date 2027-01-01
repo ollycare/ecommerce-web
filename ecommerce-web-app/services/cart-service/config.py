@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     def _load_from_parameter_store(self):
         try:
             # Use AWS_REGION environment variable (set in task definition)
-            region = os.getenv('AWS_REGION', 'eu-west-2')
+            region = os.getenv('AWS_REGION', 'ap-south-1')
             ssm = boto3.client('ssm', region_name=region)
             
             # Get parameters
